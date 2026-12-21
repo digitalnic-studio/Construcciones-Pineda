@@ -9,6 +9,11 @@
 <meta property="og:title" content="Construcciones Pineda">
 <meta property="og:description" content="Construcción, herrería y acabados. Vea los trabajos y pida su cotización por WhatsApp.">
 <meta property="og:image" content="img/edificio.jpg">
+<script>
+/* Vencimiento de la vista previa: después de esta fecha se muestra la pantalla de "vista previa terminada". Para reactivar, cambiar la fecha o dejarla vacía. */
+window.VENCE="2026-12-23T23:59:00-06:00";
+if(window.VENCE&&Date.now()>new Date(window.VENCE).getTime())document.documentElement.classList.add("vencido");
+</script>
 <style>
 @font-face{font-family:Oswald;src:url(fonts/oswald-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:WorkSans;src:url(fonts/work-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
@@ -138,9 +143,24 @@ textarea.f{min-height:76px;resize:vertical}
 .rv{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
 .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.pane.on,.lb.on{animation:none}.bar .t:before{transition:none;transform:none}.fab{transition:none}}
+.exp{display:none}
+html.vencido .wrap,html.vencido .fab,html.vencido .wm,html.vencido .lb{display:none!important}
+html.vencido .exp{display:flex;min-height:100vh;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 28px;max-width:480px;margin:0 auto}
+.exp svg{width:70px;color:var(--green);margin-bottom:14px}
+.exp small{font-family:PlexMono,monospace;font-weight:600;font-size:10px;letter-spacing:2.5px;color:var(--green)}
+.exp h1{margin:6px 0 10px}
+.exp p{color:var(--muted);font-size:15px;line-height:1.5;margin-bottom:22px}
+.exp .b{flex:none;width:100%;max-width:320px}
 </style>
 </head>
 <body>
+<div class="exp" id="exp">
+  <svg viewBox="0 0 300 130" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="17" stroke-linejoin="miter" stroke-miterlimit="10"><path d="M12 118 L96 34 L150 88"/><path d="M110 74 L182 10 L238 62"/><path d="M168 118 L222 66 L290 120"/></g></svg>
+  <small>CONSTRUCCIONES PINEDA</small>
+  <h1>Esta vista previa terminó</h1>
+  <p>Para activar el catálogo de Construcciones Pineda, escríbanos y se lo dejamos funcionando en este mismo enlace.</p>
+  <a class="b b1" href="https://wa.me/50575001521?text=Hola%20Digital%20Nic%20Studio%2C%20quiero%20activar%20el%20cat%C3%A1logo%20de%20Construcciones%20Pineda" target="_blank" rel="noopener">Escribir a Digital Nic Studio</a>
+</div>
 <div class="wm" aria-hidden="true" hidden></div>
 <div class="wrap">
 
