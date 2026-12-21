@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Construcciones Pineda · Vista previa</title>
+<meta name="description" content="Construcción, herrería y acabados. Vea los trabajos y pida su cotización por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#EEEAE2">
+<style>
+@font-face{font-family:Oswald;src:url(fonts/oswald-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:WorkSans;src:url(fonts/work-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:WorkSans;src:url(fonts/work-sans-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:PlexMono;src:url(fonts/ibm-plex-mono-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{--bg:#EEEAE2;--ink:#202326;--green:#1F6E3C;--green2:#185A31;--muted:#5A5F64;--line:#9C9282;--paper:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);font-family:WorkSans,system-ui,sans-serif;color:var(--ink);-webkit-tap-highlight-color:transparent}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:480px;margin:0 auto;padding-bottom:30px}
+
+/* marca de agua */
+.wm{position:fixed;inset:-40%;z-index:50;pointer-events:none;display:flex;flex-wrap:wrap;align-content:center;justify-content:center;gap:70px 40px;transform:rotate(-28deg)}
+.wm span{font-family:Oswald,sans-serif;font-weight:500;font-size:34px;letter-spacing:4px;color:rgba(32,35,38,.14);white-space:nowrap}
+
+/* barra superior */
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:14px 20px 10px;background:rgba(238,234,226,.94);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:box-shadow .25s}
+.top.sh{box-shadow:0 1px 0 rgba(32,35,38,.15)}
+.brand{display:flex;align-items:center;gap:10px}
+.brand svg{width:48px;color:var(--green)}
+.brand div{line-height:1}
+.brand small{display:block;font-family:PlexMono,monospace;font-weight:600;font-size:9.5px;letter-spacing:2.5px;color:var(--green)}
+.brand b{font-family:Oswald,sans-serif;font-weight:500;font-size:23px;letter-spacing:4px}
+.stamp{font-family:PlexMono,monospace;font-size:9.5px;font-weight:600;letter-spacing:1px;border:1.5px solid var(--ink);padding:4px 7px;transform:rotate(-3deg);text-align:center;line-height:1.35}
+
+/* portada */
+.hero{position:relative;margin:8px 20px 0;aspect-ratio:350/290}
+.gable{position:absolute;inset:0;clip-path:polygon(50% 0,100% 30%,100% 100%,0 100%,0 30%);background:var(--ink)}
+.gable img{position:absolute;inset:6px;width:calc(100% - 12px);height:calc(100% - 12px);object-fit:cover;object-position:50% 35%;clip-path:polygon(50% 0,100% 30%,100% 100%,0 100%,0 30%)}
+.tag{position:absolute;left:14px;bottom:14px;background:var(--green);color:#fff;font-family:PlexMono,monospace;font-size:10.5px;font-weight:600;letter-spacing:1px;padding:6px 9px}
+h1{font-family:Oswald,sans-serif;font-weight:500;font-size:36px;line-height:1.04;text-transform:uppercase;margin:20px 20px 8px}
+h1 span{color:var(--green)}
+.sub{margin:0 20px;font-size:15px;line-height:1.45;color:var(--muted)}
+.btns{display:flex;gap:10px;margin:18px 20px 0}
+.b{min-height:52px;display:flex;align-items:center;justify-content:center;gap:8px;font-family:Oswald,sans-serif;font-weight:500;font-size:16px;letter-spacing:1px;text-transform:uppercase;transition:transform .15s,background .2s}
+.b:active{transform:scale(.97)}
+.b svg{width:20px;height:20px;flex:none}
+.b1{flex:1.6;background:var(--green);color:#fff}
+.b1:active{background:var(--green2)}
+.b2{flex:1;border:2px solid var(--ink)}
+
+.lab{font-family:PlexMono,monospace;font-weight:600;font-size:11px;letter-spacing:1.5px;color:var(--green)}
+h2{font-family:Oswald,sans-serif;font-weight:500;font-size:26px;text-transform:uppercase;margin:2px 0 14px;line-height:1.1}
+
+/* proceso */
+.proc{margin:34px 20px 0}
+.steps{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;align-items:start}
+.st{background:var(--paper);padding:5px 5px 8px;box-shadow:0 1px 0 rgba(0,0,0,.08);cursor:zoom-in}
+.st img{width:100%;aspect-ratio:3/4.3;object-fit:cover}
+.st em{display:flex;justify-content:space-between;font-style:normal;font-family:PlexMono,monospace;font-size:9.5px;font-weight:600;margin-top:6px}
+.st em i{font-style:normal;color:var(--green)}
+.st:nth-child(1){transform:rotate(-2deg)}
+.st:nth-child(2){transform:rotate(1.5deg);margin-top:18px}
+.st:nth-child(3){transform:rotate(-1deg);margin-top:36px}
+.bar{display:flex;align-items:center;gap:8px;font-family:PlexMono,monospace;font-size:10.5px;font-weight:600;margin-top:18px}
+.bar .t{flex:1;height:6px;background:#CFC6B5;position:relative;overflow:hidden}
+.bar .t:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,var(--green) 0 30%,transparent 30% 35%);transform-origin:left;transform:scaleX(0);transition:transform 1.2s ease}
+.bar.on .t:before{transform:scaleX(1)}
+
+/* trabajos */
+.svc{margin:36px 20px 0}
+.tabs{display:flex;gap:18px;margin-top:6px;border-bottom:1.5px solid var(--ink);overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{all:unset;cursor:pointer;font-family:Oswald,sans-serif;font-weight:500;font-size:15px;letter-spacing:1px;text-transform:uppercase;color:#8a8e93;padding:4px 0 8px;border-bottom:3px solid transparent;margin-bottom:-1.5px;transition:color .2s,border-color .2s;white-space:nowrap}
+.tabs button.on{color:var(--ink);border-color:var(--green)}
+.pane{display:none}
+.pane.on{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.c{position:relative;overflow:hidden;aspect-ratio:1/1.05;cursor:zoom-in;background:#ddd}
+.c img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.c:active img{transform:scale(1.03)}
+.c span{position:absolute;left:0;bottom:0;background:var(--bg);font-family:PlexMono,monospace;font-size:10px;font-weight:600;padding:5px 7px}
+.rows{margin-top:6px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px dashed var(--line);padding:12px 0;font-size:14px}
+.row b{font-weight:600}
+.row span{font-family:PlexMono,monospace;color:var(--green);font-weight:600;font-size:11.5px;white-space:nowrap}
+
+/* cómo trabajo */
+.how{margin:36px 20px 0;background:var(--ink);color:#EEEAE2;padding:22px 20px}
+.how .lab{color:#7FC79A}
+.how h2{color:#fff}
+.hs{display:flex;gap:14px;padding:11px 0;border-top:1px solid rgba(238,234,226,.18)}
+.hs i{font-style:normal;font-family:Oswald,sans-serif;font-size:24px;color:#7FC79A;width:24px;line-height:1}
+.hs b{display:block;font-weight:600;font-size:14.5px}
+.hs span{font-size:13px;color:#BDB8AE}
+
+/* contacto */
+.contact{margin:30px 20px 0}
+.contact a.l{display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1.5px solid var(--ink);font-size:15px}
+.contact a.l b{font-weight:600}
+.contact a.l span{font-family:PlexMono,monospace;font-size:11.5px;color:var(--green);font-weight:600}
+.foot{text-align:center;font-size:11px;color:#8a8e93;margin:26px 20px 0;font-family:PlexMono,monospace}
+
+/* foto ampliada */
+.lb{position:fixed;inset:0;z-index:40;background:rgba(20,22,24,.94);display:none;align-items:center;justify-content:center;flex-direction:column;padding:20px}
+.lb.on{display:flex;animation:fade .25s ease}
+.lb img{max-height:72vh;max-width:100%;object-fit:contain}
+.lb p{color:#fff;font-family:Oswald,sans-serif;font-size:18px;letter-spacing:1px;text-transform:uppercase;margin-top:14px;text-align:center}
+.lb .b{margin-top:14px;padding:0 22px}
+.lb .x{position:absolute;top:14px;right:16px;color:#fff;font-size:30px;line-height:1;padding:8px;cursor:pointer;background:none;border:0}
+
+/* entrada suave */
+.rv{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.pane.on,.lb.on{animation:none}.bar .t:before{transition:none;transform:none}}
+</style>
+</head>
+<body>
+<div class="wm" aria-hidden="true"></div>
+<div class="wrap">
+
+<header class="top" id="top">
+  <div class="brand">
+    <svg viewBox="0 0 300 130" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="17" stroke-linejoin="miter" stroke-miterlimit="10"><path d="M12 118 L96 34 L150 88"/><path d="M110 74 L182 10 L238 62"/><path d="M168 118 L222 66 L290 120"/></g><g fill="currentColor"><rect x="70" y="30" width="14" height="26"/><rect x="198" y="62" width="13" height="22"/><rect x="176" y="40" width="5" height="12"/><rect x="184" y="40" width="5" height="12"/></g></svg>
+    <div><small>CONSTRUCCIONES</small><b>PINEDA</b></div>
+  </div>
+  <div class="stamp">COTIZACIÓN<br>POR WHATSAPP</div>
+</header>
+
+<section>
+  <div class="hero rv"><div class="gable"><img src="img/edificio.jpg" alt="Edificio de dos plantas pintado"></div><div class="tag">OBRA TERMINADA ✓</div></div>
+  <h1 class="rv">Construcción, herrería <span>y acabados</span></h1>
+  <p class="sub rv">Vea mis trabajos y pida su cotización directo a mi WhatsApp.</p>
+  <div class="btns rv">
+    <a class="b b1" data-wa="Hola, vi su catálogo y quiero una cotización" href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z"/></svg>Cotizar por WhatsApp</a>
+    <a class="b b2" data-mail="Cotización" href="#">Correo</a>
+  </div>
+</section>
+
+<section class="proc">
+  <div class="lab rv">// ASÍ AVANZA UNA OBRA</div>
+  <h2 class="rv">De los cimientos al acabado</h2>
+  <div class="steps rv">
+    <figure class="st" data-zoom="img/cimientos.jpg" data-cap="Cimientos y paredes de bloque"><img src="img/cimientos.jpg" alt="Cimientos" style="object-position:40% 50%"><em>01 · Cimientos <i>✓</i></em></figure>
+    <figure class="st" data-zoom="img/fachada.jpg" data-cap="Paredes y techo"><img src="img/fachada.jpg" alt="Paredes y techo" style="object-position:50% 25%"><em>02 · Paredes <i>✓</i></em></figure>
+    <figure class="st" data-zoom="img/porcelanato-piso.jpg" data-cap="Acabados en porcelanato"><img src="img/porcelanato-piso.jpg" alt="Porcelanato"><em>03 · Acabados <i>✓</i></em></figure>
+  </div>
+  <div class="bar" id="bar">OBRA COMPLETA<div class="t"></div>100%</div>
+</section>
+
+<section class="svc">
+  <div class="lab rv">// TRABAJOS REALIZADOS</div>
+  <div class="tabs rv" role="tablist">
+    <button class="on" data-t="her">Herrería</button>
+    <button data-t="con">Construcción</button>
+    <button data-t="aca">Acabados</button>
+  </div>
+
+  <div class="pane on" id="her">
+    <div class="grid">
+      <div class="c" data-zoom="img/reja.jpg" data-cap="Reja con flor de lis" data-item="Reja con flor de lis"><img src="img/reja.jpg" alt="Reja con flor de lis" style="object-position:45% 40%"><span>Reja flor de lis</span></div>
+      <div class="c" data-zoom="img/puerta.jpg" data-cap="Puerta con detalle dorado" data-item="Puerta con detalle dorado"><img src="img/puerta.jpg" alt="Puerta de hierro con detalle dorado" style="object-position:50% 45%"><span>Puerta con dorado</span></div>
+    </div>
+    <div class="rows">
+      <a class="row" data-wa="Hola, vi su catálogo y quiero cotizar: Reja con flor de lis" href="#"><b>Reja con flor de lis</b><span>Cotizar esta →</span></a>
+      <a class="row" data-wa="Hola, vi su catálogo y quiero cotizar: Puerta de hierro con detalle dorado" href="#"><b>Puerta con detalle dorado</b><span>Cotizar esta →</span></a>
+    </div>
+  </div>
+
+  <div class="pane" id="con">
+    <div class="grid">
+      <div class="c" data-zoom="img/cimientos.jpg" data-cap="Cimientos y paredes de bloque"><img src="img/cimientos.jpg" alt="Cimientos" style="object-position:40% 50%"><span>Cimientos</span></div>
+      <div class="c" data-zoom="img/dos-plantas.jpg" data-cap="Edificio de dos plantas"><img src="img/dos-plantas.jpg" alt="Edificio de dos plantas" style="object-position:50% 30%"><span>Dos plantas</span></div>
+    </div>
+    <div class="rows">
+      <a class="row" data-wa="Hola, vi su catálogo y quiero cotizar: Cimientos y paredes de bloque" href="#"><b>Cimientos y paredes</b><span>Cotizar →</span></a>
+      <a class="row" data-wa="Hola, vi su catálogo y quiero cotizar: Construcción de casa o local" href="#"><b>Casas y locales</b><span>Cotizar →</span></a>
+    </div>
+  </div>
+
+  <div class="pane" id="aca">
+    <div class="grid">
+      <div class="c" data-zoom="img/porcelanato-pared.jpg" data-cap="Porcelanato en pared"><img src="img/porcelanato-pared.jpg" alt="Porcelanato en pared"><span>Porcelanato pared</span></div>
+      <div class="c" data-zoom="img/porcelanato-piso.jpg" data-cap="Porcelanato en piso"><img src="img/porcelanato-piso.jpg" alt="Porcelanato en piso"><span>Porcelanato piso</span></div>
+      <div class="c" data-zoom="img/cielo-falso.jpg" data-cap="Cielo falso"><img src="img/cielo-falso.jpg" alt="Cielo falso" style="object-position:50% 20%"><span>Cielo falso</span></div>
+      <div class="c" data-zoom="img/edificio.jpg" data-cap="Pintura de edificio"><img src="img/edificio.jpg" alt="Pintura de edificio" style="object-position:50% 30%"><span>Pintura</span></div>
+    </div>
+    <div class="rows">
+      <a class="row" data-wa="Hola, vi su catálogo y quiero cotizar: Porcelanato" href="#"><b>Porcelanato</b><span>Cotizar →</span></a>
+      <a class="row" data-wa="Hola, vi su catálogo y quiero cotizar: Cielo falso" href="#"><b>Cielo falso</b><span>Cotizar →</span></a>
+      <a class="row" data-wa="Hola, vi su catálogo y quiero cotizar: Pintura" href="#"><b>Pintura</b><span>Cotizar →</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="how rv">
+  <div class="lab">// CÓMO TRABAJO</div>
+  <h2>Así de fácil</h2>
+  <div class="hs"><i>1</i><div><b>Me escribe</b><span>Por WhatsApp o correo, con lo que necesita.</span></div></div>
+  <div class="hs"><i>2</i><div><b>Le doy su presupuesto</b><span>Según el trabajo y las medidas.</span></div></div>
+  <div class="hs"><i>3</i><div><b>Hago el trabajo</b><span>Construcción, herrería y acabados.</span></div></div>
+</section>
+
+<section class="contact rv">
+  <div class="lab">// CONTACTO</div>
+  <a class="l" data-wa="Hola, vi su catálogo y quiero una cotización" href="#"><b>WhatsApp</b><span>7698 6437 →</span></a>
+  <a class="l" data-mail="Cotización" href="#"><b>Correo</b><span>Escribir →</span></a>
+</section>
+
+<p class="foot">Vista previa · Hecho por Digital Nic Studio</p>
+</div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true">
+  <button class="x" id="lbx" aria-label="Cerrar">×</button>
+  <img id="lbi" alt="">
+  <p id="lbp"></p>
+  <a class="b b1" id="lbb" href="#">Cotizar esto</a>
+</div>
+
+<script>
+(function(){
+  var WA="50576986437", MAIL="melking775@gmail.com";
+  function wa(t){return "https://wa.me/"+WA+"?text="+encodeURIComponent(t)}
+  function mail(s){return "mailto:"+MAIL+"?subject="+encodeURIComponent(s)+"&body="+encodeURIComponent("Hola, vi su catálogo y quiero una cotización. Necesito:\n\n")}
+  document.querySelectorAll("[data-wa]").forEach(function(a){a.href=wa(a.dataset.wa);a.target="_blank";a.rel="noopener"});
+  document.querySelectorAll("[data-mail]").forEach(function(a){a.href=mail(a.dataset.mail)});
+
+  // marca de agua
+  var w=document.querySelector(".wm"),h="";for(var i=0;i<40;i++)h+="<span>VISTA PREVIA · DIGITAL NIC STUDIO</span>";w.innerHTML=h;
+
+  // pestañas
+  var tabs=document.querySelectorAll(".tabs button");
+  tabs.forEach(function(b){b.addEventListener("click",function(){
+    tabs.forEach(function(x){x.classList.toggle("on",x===b)});
+    document.querySelectorAll(".pane").forEach(function(p){p.classList.toggle("on",p.id===b.dataset.t)});
+  })});
+
+  // foto ampliada
+  var lb=document.getElementById("lb"),lbi=document.getElementById("lbi"),lbp=document.getElementById("lbp"),lbb=document.getElementById("lbb");
+  document.querySelectorAll("[data-zoom]").forEach(function(el){el.addEventListener("click",function(){
+    lbi.src=el.dataset.zoom;lbi.alt=el.dataset.cap;lbp.textContent=el.dataset.cap;
+    lbb.href=wa("Hola, vi su catálogo y quiero cotizar: "+el.dataset.cap);lbb.target="_blank";
+    lb.classList.add("on");history.pushState({lb:1},"");
+  })});
+  function close(){lb.classList.remove("on")}
+  document.getElementById("lbx").addEventListener("click",function(){history.back()});
+  lb.addEventListener("click",function(e){if(e.target===lb)history.back()});
+  window.addEventListener("popstate",close);
+
+  // barra superior con sombra
+  var top=document.getElementById("top");
+  window.addEventListener("scroll",function(){top.classList.toggle("sh",scrollY>8)},{passive:true});
+
+  // entradas suaves
+  var bar=document.getElementById("bar");
+  if("IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add(e.target===bar?"on":"in");io.unobserve(e.target)}})},{threshold:.15});
+    document.querySelectorAll(".rv").forEach(function(el){io.observe(el)});io.observe(bar);
+  }else{document.querySelectorAll(".rv").forEach(function(el){el.classList.add("in")});bar.classList.add("on")}
+})();
+</script>
+</body>
+</html>
